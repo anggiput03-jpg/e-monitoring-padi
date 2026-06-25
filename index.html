@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>e-Monitoring Padi Profesional</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<header class="hero">
+<h1>🌾 e‑Monitoring Padi</h1>
+<p>Teknologi Produksi Tanaman Pangan - Universitas Hasanuddin</p>
+<p><b>Anggi | V026251045</b></p>
+</header>
+
+<nav>
+<a href="#dashboard">Dashboard</a>
+<a href="#alur">Alur Sistem</a>
+<a href="#komponen">Komponen TI</a>
+<a href="#manfaat">Manfaat</a>
+</nav>
+
+<section id="dashboard">
+<h2>Dashboard Monitoring</h2>
+<div class="cards">
+<div class="card"><h3>Kelembaban Tanah</h3><span id="soil">78%</span></div>
+<div class="card"><h3>Suhu Udara</h3><span id="temp">29°C</span></div>
+<div class="card"><h3>Tinggi Air</h3><span id="water">18 cm</span></div>
+</div>
+<canvas id="chart"></canvas>
+</section>
+
+<section id="alur">
+<h2>Diagram Alur Sistem</h2>
+<p>Sensor → ESP32/Arduino → Internet → Server/Database → Website → Petani</p>
+</section>
+
+<section id="komponen">
+<h2>Komponen TI</h2>
+<div class="cards">
+<div class="card"><h3>Hardware</h3><p>Sensor, ESP32, Laptop, Smartphone</p></div>
+<div class="card"><h3>Software</h3><p>HTML, CSS, JavaScript, Firebase/MySQL</p></div>
+<div class="card"><h3>Network</h3><p>Internet dan WiFi</p></div>
+<div class="card"><h3>Brainware</h3><p>Petani, Penyuluh, Admin</p></div>
+</div>
+</section>
+
+<section id="manfaat">
+<h2>Manfaat</h2>
+<ul>
+<li>Monitoring real-time</li>
+<li>Efisiensi pengelolaan sawah</li>
+<li>Meningkatkan produktivitas padi</li>
+<li>Mengurangi kesalahan pengairan</li>
+</ul>
+</section>
+
+<footer>© 2026 e‑Monitoring Padi</footer>
+<script src="script.js"></script>
+</body>
+</html>
